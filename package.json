@@ -1,0 +1,41 @@
+{
+  "name": "astrodice-mcp",
+  "version": "0.1.0",
+  "description": "AstroDice MCP server — free, local, offline astrology dice readings (planet + zodiac sign + house) with original English interpretations.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "astrodice-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test tests/astrology.test.mjs && node tests/mcp-e2e.mjs",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "astrology",
+    "astrodice",
+    "astrology-dice",
+    "model-context-protocol"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0"
+  }
+}
