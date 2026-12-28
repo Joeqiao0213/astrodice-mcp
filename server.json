@@ -1,8 +1,9 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
-  "name": "io.github.Joeqiao0213/astrodice-mcp",
-  "description": "Free, local, offline astrology dice readings (planet + zodiac sign + house) with original English interpretations. Includes roll, sun-sign lookup, combination explanation, daily reflection, and an about tool.",
-  "version": "0.1.0",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.joeqiao0213/astrodice-mcp",
+  "title": "AstroDice MCP",
+  "description": "Free offline astrology dice readings: planet, zodiac sign and house with original interpretations.",
+  "version": "0.1.1",
   "repository": {
     "url": "https://github.com/Joeqiao0213/astrodice-mcp",
     "source": "github"
@@ -11,7 +12,7 @@
     {
       "registryType": "npm",
       "identifier": "astrodice-mcp",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": {
         "type": "stdio"
       },

@@ -39,7 +39,7 @@ function ordinalSuffix(n: number): string {
 }
 
 const server = new McpServer(
-  { name: 'astrodice-mcp', version: '0.1.0' },
+  { name: 'astrodice-mcp', version: '0.1.1' },
   { capabilities: { tools: {} } },
 );
 
