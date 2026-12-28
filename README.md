@@ -5,7 +5,7 @@ A free, local, offline [Model Context Protocol](https://modelcontextprotocol.io)
 - **Runs 100% locally** — no network requests, no API key, no data collection.
 - **MIT licensed** — free to use and adapt.
 - One-command install: `npx -y astrodice-mcp`.
-- **Version:** 0.1.1
+- **Version:** 0.1.2
 - **Source:** https://github.com/Joeqiao0213/astrodice-mcp
 - **npm:** https://www.npmjs.com/package/astrodice-mcp
 - **Guide:** https://astrodice.ai/mcp — install steps, client configs and the 5-tool reference.
@@ -85,8 +85,8 @@ Add to `.cursor/mcp.json`:
 
 In Cline's MCP Servers settings, add a new server with command `npx` and args `-y astrodice-mcp`.
 
-> Prefer a pinned tarball? Install the one attached to the [v0.1.1 GitHub Release](https://github.com/Joeqiao0213/astrodice-mcp/releases/tag/v0.1.1):
-> `npm install https://github.com/Joeqiao0213/astrodice-mcp/releases/download/v0.1.1/astrodice-mcp-0.1.1.tgz`
+> Prefer a pinned tarball? Install the one attached to the [v0.1.2 GitHub Release](https://github.com/Joeqiao0213/astrodice-mcp/releases/tag/v0.1.2):
+> `npm install https://github.com/Joeqiao0213/astrodice-mcp/releases/download/v0.1.2/astrodice-mcp-0.1.2.tgz`
 > then use `npx astrodice-mcp`.
 
 ## Development

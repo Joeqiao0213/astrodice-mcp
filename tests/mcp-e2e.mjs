@@ -9,7 +9,7 @@ import path from 'node:path';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PROJECT_DIR = path.resolve(__dirname, '..');
 
-const client = new Client({ name: 'astrodice-mcp-e2e', version: '0.1.1' });
+const client = new Client({ name: 'astrodice-mcp-e2e', version: '0.1.2' });
 const transport = new StdioClientTransport({
   command: process.execPath,
   args: [path.join(PROJECT_DIR, 'dist', 'index.js')],
