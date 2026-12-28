@@ -1,5 +1,6 @@
 # AstroDice MCP
 
+[![LobeHub MCP](https://lobehub.com/badge/mcp-full/joeqiao0213-astrodice-mcp)](https://lobehub.com/mcp/joeqiao0213-astrodice-mcp)
 A free, local, offline [Model Context Protocol](https://modelcontextprotocol.io) server that rolls astrology dice — a **planet**, a **zodiac sign**, and a **house** — and returns original, short English symbolic interpretations. Every result links back to [astrodice.ai](https://astrodice.ai/) for the full interactive 3D dice experience.
 
 - **Runs 100% locally** — no network requests, no API key, no data collection.
@@ -10,6 +11,7 @@ A free, local, offline [Model Context Protocol](https://modelcontextprotocol.io)
 - **npm:** https://www.npmjs.com/package/astrodice-mcp
 - **Guide:** https://astrodice.ai/mcp — install steps, client configs and the 5-tool reference.
 - **Official MCP Registry:** `io.github.Joeqiao0213/astrodice-mcp` — https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Joeqiao0213%2Fastrodice-mcp
+- **LobeHub:** https://lobehub.com/mcp/joeqiao0213-astrodice-mcp
 - **Agent Skill:** [`skills/astrodice-mcp/SKILL.md`](skills/astrodice-mcp/SKILL.md)
 
 ## Tools
