@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
-  "name": "io.github.TODO_GITHUB_OWNER/astrodice-mcp",
+  "name": "io.github.Joeqiao0213/astrodice-mcp",
   "description": "Free, local, offline astrology dice readings (planet + zodiac sign + house) with original English interpretations. Includes roll, sun-sign lookup, combination explanation, daily reflection, and an about tool.",
   "version": "0.1.0",
   "repository": {
-    "url": "https://github.com/TODO_GITHUB_OWNER/astrodice-mcp",
+    "url": "https://github.com/Joeqiao0213/astrodice-mcp",
     "source": "github"
   },
   "packages": [

@@ -3,6 +3,15 @@
   "version": "0.1.0",
   "description": "AstroDice MCP server — free, local, offline astrology dice readings (planet + zodiac sign + house) with original English interpretations.",
   "license": "MIT",
+  "author": "AstroDice",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Joeqiao0213/astrodice-mcp.git"
+  },
+  "homepage": "https://github.com/Joeqiao0213/astrodice-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/Joeqiao0213/astrodice-mcp/issues"
+  },
   "type": "module",
   "bin": {
     "astrodice-mcp": "dist/index.js"
