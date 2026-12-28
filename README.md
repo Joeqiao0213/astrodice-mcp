@@ -14,6 +14,7 @@ A free, local, offline [Model Context Protocol](https://modelcontextprotocol.io)
 - **Official MCP Registry:** `io.github.Joeqiao0213/astrodice-mcp` — https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Joeqiao0213%2Fastrodice-mcp
 - **LobeHub:** https://lobehub.com/mcp/joeqiao0213-astrodice-mcp
 - **Agent Skill:** [`skills/astrodice-mcp/SKILL.md`](skills/astrodice-mcp/SKILL.md)
+- **Sibling project:** [Moira MCP](https://mymoira.com/mcp) — Hellenistic astrology for MCP clients, separate brand and codebase
 
 ## Tools
 
@@ -104,6 +105,10 @@ npm pack          # build a publishable tarball
 
 - Source: `src/` (TypeScript, ESM).
 - Tests: `tests/astrology.test.mjs` (unit) and `tests/mcp-e2e.mjs` (spawns the built server and drives it with the official MCP SDK `Client`).
+
+## Related
+
+- **[Moira MCP](https://mymoira.com/mcp)** — an independent MCP server by the same author for Hellenistic astrology: natal charts with Alcabitius houses, transits, sky positions, moon phases and annual profections (`npx -y moira-mcp`, 6 local tools, no API key). AstroDice and Moira are separate brands and codebases; AstroDice MCP does not depend on Moira MCP, and either can be installed on its own.
 
 ## Privacy
 
