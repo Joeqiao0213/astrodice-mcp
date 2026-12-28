@@ -9,6 +9,7 @@ A free, local, offline [Model Context Protocol](https://modelcontextprotocol.io)
 - **Source:** https://github.com/Joeqiao0213/astrodice-mcp
 - **npm:** https://www.npmjs.com/package/astrodice-mcp
 - **Guide:** https://astrodice.ai/mcp — install steps, client configs and the 5-tool reference.
+- **Official MCP Registry:** `io.github.Joeqiao0213/astrodice-mcp` — https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Joeqiao0213%2Fastrodice-mcp
 - **Agent Skill:** [`skills/astrodice-mcp/SKILL.md`](skills/astrodice-mcp/SKILL.md)
 
 ## Tools
