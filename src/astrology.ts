@@ -107,7 +107,7 @@ function reflectOnQuestion(question: string | undefined, planet: Planet, sign: S
     case 1:
       return `For "${q}", ${planet.id} in ${sign.id} invites you to lean into ${planet.keywords[0]} while staying honest about the ${house.domain} dimension.`;
     default:
-      return `Reading "${q}" through this throw, the through-line is ${planet.keywords[0]} expressed with ${sign.keywords[1]} — most visible in the area of ${house.domain}.`;
+      return `Reading "${q}" through this throw, the through-line is ${planet.keywords[0]} expressed in a ${sign.keywords[1]} way — most visible in the area of ${house.domain}.`;
   }
 }
 
