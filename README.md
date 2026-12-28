@@ -6,6 +6,8 @@ A free, local, offline [Model Context Protocol](https://modelcontextprotocol.io)
 - **MIT licensed** — free to use and adapt.
 - One-command install: `npx -y astrodice-mcp`.
 - **Source:** https://github.com/Joeqiao0213/astrodice-mcp
+- **Guide:** https://astrodice.ai/mcp — install steps, client configs and the 5-tool reference.
+- **Agent Skill:** [`skills/astrodice-mcp/SKILL.md`](skills/astrodice-mcp/SKILL.md)
 
 ## Tools
 
