@@ -1,6 +1,9 @@
 # AstroDice MCP
 
 [![LobeHub MCP](https://lobehub.com/badge/mcp-full/joeqiao0213-astrodice-mcp)](https://lobehub.com/mcp/joeqiao0213-astrodice-mcp)
+[![skills.sh](https://skills.sh/b/joeqiao0213/astrodice-mcp)](https://skills.sh/joeqiao0213/astrodice-mcp)
+[![Skillget](https://img.shields.io/badge/skillget.dev-listing-blue)](https://skillget.dev/listings/joeqiao0213-astrodice-mcp)
+[![SkillsLLM](https://img.shields.io/badge/skillsllm.com-skill-blue)](https://skillsllm.com/skill/astrodice-mcp)
 
 A free, local, offline [Model Context Protocol](https://modelcontextprotocol.io) server that rolls astrology dice — a **planet**, a **zodiac sign**, and a **house** — and returns original, short English symbolic interpretations. Every result links back to [astrodice.ai](https://astrodice.ai/) for the full interactive 3D dice experience.
 
@@ -93,6 +96,16 @@ In Cline's MCP Servers settings, add a new server with command `npx` and args `-
 > Prefer a pinned tarball? Install the one attached to the [v0.1.2 GitHub Release](https://github.com/Joeqiao0213/astrodice-mcp/releases/tag/v0.1.2):
 > `npm install https://github.com/Joeqiao0213/astrodice-mcp/releases/download/v0.1.2/astrodice-mcp-0.1.2.tgz`
 > then use `npx astrodice-mcp`.
+
+## Agent Skill
+
+This repository also ships an [Agent Skill](skills/astrodice-mcp/SKILL.md) at `skills/astrodice-mcp/SKILL.md`. It teaches an AI coding agent when and how to use the AstroDice tools, without configuring the MCP server first. Install it via [skills.sh](https://skills.sh/):
+
+```bash
+npx skills add Joeqiao0213/astrodice-mcp --skill astrodice-mcp
+```
+
+The skill follows the standard `SKILL.md` format and can be installed to compatible agents including Claude Code, Codex, Cursor, Gemini CLI, OpenClaw and CodeBuddy (run `npx skills add --help` for the full list and `--agent` / `--global` options). To call the tools themselves, use the MCP installation above.
 
 ## Development
 
